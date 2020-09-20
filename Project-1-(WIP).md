@@ -29,6 +29,33 @@ vyos@vyos01/02-yourname:~# set interfaces ethernet eth2 description SEC440-OPT
 
 vyos@vyos01/02-yourname:~# set interfaces ethernet eth2 address 10.0.6.2/24
 
+vyos@vyos01/02-yourname:~# commit
+
+vyos@vyos01/02-yourname:~# save
+
+The below set of commands will be the firewalls ruleset for now.
+
+vyos@vyos01/02-yourname:~# set nat destination rule 10 description HTTP
+
+vyos@vyos01/02-yourname:~# set nat destination rule 10 destination port 80
+
+vyos@vyos01/02-yourname:~# set nat destination rule 10 inbound-interface eth0
+
+vyos@vyos01/02-yourname:~# set nat destination rule 10 protocol tcp
+
+vyos@vyos01/02-yourname:~# set nat destination rule 10 translation address 10.0.5.100
+
+vyos@vyos01/02-yourname:~# set nat destination rule 15 destination port 22
+
+vyos@vyos01/02-yourname:~# set nat destination rule 15 inbound-interface eth0
+
+vyos@vyos01/02-yourname:~# set nat destination rule 15 protocol tcp
+
+vyos@vyos01/02-yourname:~# set nat destination rule 15 translation address 10.0.5.100
+
+vyos@vyos01/02-yourname:~# set nat source rule 10 description NAT FROM LAN to WAN
+
+vyos@vyos01/02-yourname:~# set nat source rule 10 
 
 
 
