@@ -37,7 +37,13 @@ The above image shows the configuration changes necessary for it to be networked
 
 **ON XBUNTU-WAN**
 
-The below file path shows how to reach the network settings and how to reach them using the highlighted file paths.
+The below image shows how to reach the network settings using the highlighted file paths.
+
+ ![](https://user-images.githubusercontent.com/47860561/93721541-01453880-fb5f-11ea-997c-5ce1450e999d.JPG)
+
+**ON XBUNTU-LAN**
+
+The below image shows how to reach the network settings using the highlighted file paths.
 
  
 
