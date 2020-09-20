@@ -15,6 +15,23 @@ vyos@vyos01/02-yourname:~# exit
 
 vyos@vyos01/02-yourname:~$ reboot
 
+The next commands will set the network interfaces.
+
+vyos@vyos01/02-yourname:~# set interfaces ethernet eth0 address 10.0.17.20/24
+
+vyos@vyos01/02-yourname:~# set interfaces ethernet eth0 description SEC440-WAN
+
+vyos@vyos01/02-yourname:~# set interfaces ethernet eth1 description SEC440-LAN
+
+vyos@vyos01/02-yourname:~# set interfaces ethernet eth1 address 10.0.5.2/24
+
+vyos@vyos01/02-yourname:~# set interfaces ethernet eth2 description SEC440-OPT
+
+vyos@vyos01/02-yourname:~# set interfaces ethernet eth2 address 10.0.6.2/24
+
+
+
+
 ****ON WEB-01****
 
 [root@web01-yourname ~]# nmtui
