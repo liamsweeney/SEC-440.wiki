@@ -21,8 +21,19 @@ vyos@vyos01/02-yourname:~$ reboot
 
 ![](https://user-images.githubusercontent.com/47860561/93721306-1ae58080-fb5d-11ea-8a68-f87b80409a3a.png)
 
-The above image shows the configuration changes necessary for it to be networked correctly. 
+The above image shows the configuration changes necessary for it to be networked correctly. The commands below allow for http and ssh to come through WEB-01's firewall permanently. 
 
+[root@web01-yourname ~]#sudo firewall-cmd --zone=public --permanent --add-port=80/tcp
+
+[root@web01-yourname ~]#sudo firewall-cmd --zone=public --permanent --add-port=22/tcp
+
+[root@web01-yourname ~]#yum install -y httpd
+
+[root@web01-yourname ~]#yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+
+[root@web01-yourname ~]#systemctl restart sshd
+
+[root@web01-yourname ~]#systemctl restart httpd
 
 
 
