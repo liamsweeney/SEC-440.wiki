@@ -21,6 +21,8 @@ vyos@vyos01/02-yourname:~$ reboot
 
 ![](https://user-images.githubusercontent.com/47860561/93721306-1ae58080-fb5d-11ea-8a68-f87b80409a3a.png)
 
+The above image shows the configuration changes necessary for it to be networked correctly. 
+
 
 
 
