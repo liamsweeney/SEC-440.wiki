@@ -115,6 +115,10 @@ The below image shows how to reach the network settings using the highlighted fi
 
 ![](https://user-images.githubusercontent.com/47860561/93721744-fc34b900-fb5f-11ea-8a92-31c663242d14.JPG)
 
+## PROJECT 1 REFLECTIONS
+
+I ran into quite few issues, and in the end my WAN networking was still not fully functional, despite my firewall rules and network setup seemingly being correct. Despite this I was able to make the rest of the Project 1 network work. I was able to learn how to setup VRRP for redundancy on for servers in case of one firewall going down. For most of the project the commands entered were a refresher on how to work in the vyos, centos, and ubuntu environments with the basic setup of the network. The issues that arose during setup were mostly due to my original misunderstandings about how VRRP worked, and some confusion over what IP should have been set for the DNS in the firewall and on the ubuntu systems.  
+
  
 
 
