@@ -35,6 +35,11 @@ The above image shows the configuration changes necessary for it to be networked
 
 [root@web01-yourname ~]#systemctl restart httpd
 
+**ON XBUNTU-WAN**
+
+The below file path shows how to reach the network settings and how to reach them using the highlighted file paths.
+
+ 
 
 
 
