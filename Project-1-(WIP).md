@@ -1,7 +1,7 @@
 # **PROJECT 1**
 First set all network adapters on all the devices to the correct networks. Then go on to both Vyos systems, log on, and enter the following in each:
 
-# **ON VYOS 1 & 2**
+## **ON VYOS 1 & 2**
 
 vyos@vyos01/02-yourname:~$ configure
 
@@ -59,7 +59,7 @@ vyos@vyos01/02-yourname:~# set nat source rule 10
 
 
 
-# ****ON WEB-01****
+## ****ON WEB-01****
 
 [root@web01-yourname ~]# nmtui
 
@@ -85,7 +85,7 @@ The below image shows how to reach the network settings using the highlighted fi
 
  ![](https://user-images.githubusercontent.com/47860561/93721541-01453880-fb5f-11ea-997c-5ce1450e999d.JPG)
 
-# **ON XBUNTU-LAN**
+## **ON XBUNTU-LAN**
 
 The below image shows how to reach the network settings using the highlighted file paths.
 
