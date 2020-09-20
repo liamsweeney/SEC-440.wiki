@@ -19,7 +19,7 @@ vyos@vyos01/02-yourname:~$ reboot
 
 [root@web01-yourname ~]# nmtui
 
-![](https://github.com/liamsweeney/SEC-440/issues/1)
+![](https://user-images.githubusercontent.com/47860561/93721306-1ae58080-fb5d-11ea-8a68-f87b80409a3a.png)
 
 
 
