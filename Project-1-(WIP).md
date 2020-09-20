@@ -1,7 +1,7 @@
 # **PROJECT 1**
 First set all network adapters on all the devices to the correct networks. Then go on to both Vyos systems, log on, and enter the following in each:
 
-**ON VYOS 1 & 2**
+# **ON VYOS 1 & 2**
 
 vyos@vyos01/02-yourname:~$ configure
 
@@ -15,7 +15,7 @@ vyos@vyos01/02-yourname:~# exit
 
 vyos@vyos01/02-yourname:~$ reboot
 
-The next commands will set the network interfaces.
+**The next commands will set the network interfaces.**
 
 vyos@vyos01/02-yourname:~# set interfaces ethernet eth0 address 10.0.17.20/24
 
@@ -33,7 +33,7 @@ vyos@vyos01/02-yourname:~# commit
 
 vyos@vyos01/02-yourname:~# save
 
-The below set of commands will be the firewalls ruleset for now.
+**The below set of commands will be the firewalls ruleset for now.**
 
 vyos@vyos01/02-yourname:~# set nat destination rule 10 description HTTP
 
@@ -59,7 +59,7 @@ vyos@vyos01/02-yourname:~# set nat source rule 10
 
 
 
-****ON WEB-01****
+# ****ON WEB-01****
 
 [root@web01-yourname ~]# nmtui
 
@@ -79,13 +79,13 @@ The above image shows the configuration changes necessary for it to be networked
 
 [root@web01-yourname ~]#systemctl restart httpd
 
-**ON XBUNTU-WAN**
+## **ON XBUNTU-WAN**
 
 The below image shows how to reach the network settings using the highlighted file paths.
 
  ![](https://user-images.githubusercontent.com/47860561/93721541-01453880-fb5f-11ea-997c-5ce1450e999d.JPG)
 
-**ON XBUNTU-LAN**
+# **ON XBUNTU-LAN**
 
 The below image shows how to reach the network settings using the highlighted file paths.
 
