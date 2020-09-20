@@ -55,9 +55,31 @@ vyos@vyos01/02-yourname:~# set nat destination rule 15 translation address 10.0.
 
 vyos@vyos01/02-yourname:~# set nat source rule 10 description NAT FROM LAN to WAN
 
-vyos@vyos01/02-yourname:~# set nat source rule 10 
+vyos@vyos01/02-yourname:~# set nat source rule 10 outbound-interface eth0
 
+vyos@vyos01/02-yourname:~# set nat source rule 10 source address 10.0.5.0/24
 
+vyos@vyos01/02-yourname:~# set nat source rule 10 translation address masquerade
+
+vyos@vyos01/02-yourname:~# set protcols static route 0.0.0.0/0 next-hop 10.0.17.2
+vyos@vyos01/02-yourname:~# commit
+vyos@vyos01/02-yourname:~# save
+
+**The next set of commands handles the DNS for the systems**
+
+vyos@vyos01/02-yourname:~# set service dns forwarding allow-from 10.0.5.0/24
+
+vyos@vyos01/02-yourname:~# set service dns forwarding allow-from 10.0.6.0/24
+
+vyos@vyos01/02-yourname:~# set service dns forwarding listen-address 10.0.5.2
+
+vyos@vyos01/02-yourname:~# set service dns forwarding listen-address 10.0.6.2
+
+vyos@vyos01/02-yourname:~# set service dns forwarding system
+
+vyos@vyos01/02-yourname:~# commit
+
+vyos@vyos01/02-yourname:~# save
 
 ## ****ON WEB-01****
 
