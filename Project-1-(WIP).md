@@ -45,6 +45,8 @@ The below image shows how to reach the network settings using the highlighted fi
 
 The below image shows how to reach the network settings using the highlighted file paths.
 
+![](https://user-images.githubusercontent.com/47860561/93721744-fc34b900-fb5f-11ea-8a92-31c663242d14.JPG)
+
  
 
 
