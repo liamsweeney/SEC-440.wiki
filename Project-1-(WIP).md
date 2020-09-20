@@ -62,7 +62,9 @@ vyos@vyos01/02-yourname:~# set nat source rule 10 source address 10.0.5.0/24
 vyos@vyos01/02-yourname:~# set nat source rule 10 translation address masquerade
 
 vyos@vyos01/02-yourname:~# set protcols static route 0.0.0.0/0 next-hop 10.0.17.2
+
 vyos@vyos01/02-yourname:~# commit
+
 vyos@vyos01/02-yourname:~# save
 
 **The next set of commands handles the DNS for the systems**
