@@ -71,4 +71,5 @@ After this has been done go into the /etc/keepalived/keepalived.conf file and ad
 Now that both systems have been configured its time to restart both service to complete the project. This is done using the following commands:
 
 champuser@ubuntu:~$ systemctl restart haproxy
+
 champuser@ubuntu:~$ systemctl restart keepalived 
