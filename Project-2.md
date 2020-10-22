@@ -41,7 +41,7 @@ vyos@vyos01/02-yourname:~# save
 ![](https://user-images.githubusercontent.com/47860561/96905176-1c5cde00-1466-11eb-89c5-6e90c7a69a5a.PNG)
  
 ## On Web01 and Web02:
-Using nmuti make sure that both devices are networked correctly with the gateway and DNS servers set to the same '10.0.5.1' address. On the command line for both devices youll want to enter the below command:
+Using nmuti make sure that both systems are networked correctly with the gateway and DNS servers set to the same '10.0.5.1' address. On the command line for both systems you'll want to enter the below command:
 
 [root@web01/2-yourname ~]# sudo firewall-cmd --permanent --add-port=80/tcp
 
@@ -50,4 +50,21 @@ Using nmuti make sure that both devices are networked correctly with the gateway
 The below image shows what the firewall on both devices should look like after the port is added:
 ![](https://user-images.githubusercontent.com/47860561/96909276-d3a82380-146b-11eb-9ede-db7a025ece37.PNG)
 
+## On the HA1 and HA2 Systems
+Configure the IP addresses by editing the file as shown below:
+![](https://user-images.githubusercontent.com/47860561/96928891-3bb83300-1487-11eb-9393-a5a62e2e2cb0.PNG)
 
+After a quick restart you should now update the systems and download the proxy applications using the below commands:
+
+champuser@ubuntu:~$ apt-get update
+
+champuser@ubuntu:~$ apt-get haproxy
+
+champuser@ubuntu:~$ apt-get keepalived
+
+Then using your editing tool of choice go into the /etc/haproxy/haproxy.cfg file and add the following lines to the bottom of the file:
+![](https://user-images.githubusercontent.com/47860561/96931311-16c5bf00-148b-11eb-9550-a89d2094709f.PNG)
+
+After this has been done go into the /etc/keepalived/keepalived.conf file and add the following using your text editor of choice:
+![](https://user-images.githubusercontent.com/47860561/96931708-b6834d00-148b-11eb-945e-3fc8899db511.PNG)
+  
