@@ -67,4 +67,8 @@ Then using your editing tool of choice go into the /etc/haproxy/haproxy.cfg file
 
 After this has been done go into the /etc/keepalived/keepalived.conf file and add the following using your text editor of choice:
 ![](https://user-images.githubusercontent.com/47860561/96931708-b6834d00-148b-11eb-945e-3fc8899db511.PNG)
-  
+
+Now that both systems have been configured its time to restart both service to complete the project. This is done using the following commands:
+
+champuser@ubuntu:~$ systemctl restart haproxy
+champuser@ubuntu:~$ systemctl restart keepalived 
