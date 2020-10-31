@@ -10,3 +10,9 @@ Pritunl is an open source VPN server software that was developed on the OpenVPN 
 For this project Isaac Reeves and I plan to research how to install and configure Pritunl on both the server and client ends. The documentation below will show how to install and configure the Pritunl service. 
 
 # Objectives
+* 
+* 
+* 
+
+# Build Procedures
+
