@@ -57,6 +57,9 @@ Once logged on all the configuration should resemble the images below for the us
 
 ![SEC-440 Security ID 4](https://user-images.githubusercontent.com/47860561/97827152-742eec80-1c91-11eb-90ff-8f100b1b8b72.PNG)
 
+## Testing
+This link leads to a video that tests the system by starting it, accessing it, and using it: https://drive.google.com/file/d/1PB291AeA3OMVD_l0mEIpAGntiobKhkvn/view
+
 
 
 
