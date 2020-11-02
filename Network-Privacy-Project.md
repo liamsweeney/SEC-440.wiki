@@ -36,7 +36,7 @@ ubuntu@ec2-[YOUR IP]:~$ sudo systemctl start pritunl mongodb ; sudo systemctl en
 ## Configuring Pritunl
 Now that the server has been installed, it is time to configure it. This is accomplished by navigating to the address of the server in a webrowser to access the web login. The image below shows what that login screen should look like:
 
-![](https://github.com/liamsweeney/SEC-440/issues/1#issuecomment-720195563)
+![image](https://user-images.githubusercontent.com/47860561/97822853-27ddaf80-1c85-11eb-9686-5d4885238f5c.png)
 
 ubuntu@ec2-[YOUR IP]:~$
 
