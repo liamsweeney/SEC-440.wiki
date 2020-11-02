@@ -33,6 +33,9 @@ ubuntu@ec2-[YOUR IP]:~$ sudo apt-get --assume-yes install pritunl mongodb-server
 
 ubuntu@ec2-[YOUR IP]:~$ sudo systemctl start pritunl mongodb ; sudo systemctl enable pritunl mongodb
 
+## Configuring Pritunl
+Now that the server has been installed, it is time to configure it. This is accomplished by navigating to the address of the server in a webrowser to access the web login.
+
 ubuntu@ec2-[YOUR IP]:~$
 
 
