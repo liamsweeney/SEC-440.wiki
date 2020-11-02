@@ -48,5 +48,17 @@ Now that the server has been installed, it is time to configure it. This is acco
 
 Once logged on all the configuration should resemble the images below for the users and servers 
 
+![SEC-440 Security ID 1](https://user-images.githubusercontent.com/47860561/97827043-21553500-1c91-11eb-9e64-38cf8d9c9fbe.PNG)
+
+
+![SEC-440 Security ID 2](https://user-images.githubusercontent.com/47860561/97827076-4053c700-1c91-11eb-8e1c-09fd3f173963.PNG)
+
+![SEC-440 Security ID 3](https://user-images.githubusercontent.com/47860561/97827115-595c7800-1c91-11eb-9fbe-89f56a5acc61.PNG)
+
+![SEC-440 Security ID 4](https://user-images.githubusercontent.com/47860561/97827152-742eec80-1c91-11eb-90ff-8f100b1b8b72.PNG)
+
+
+
+
 
 
