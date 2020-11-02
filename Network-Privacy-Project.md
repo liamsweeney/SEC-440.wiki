@@ -33,11 +33,19 @@ ubuntu@ec2-[YOUR IP]:~$ sudo apt-get --assume-yes install pritunl mongodb-server
 
 ubuntu@ec2-[YOUR IP]:~$ sudo systemctl start pritunl mongodb ; sudo systemctl enable pritunl mongodb
 
+Now we need to get the setup key from the server by navigating to the servers IP address in a web browser, this can be seen in the image below:
+
+![SEC-440 Federated Id 1](https://user-images.githubusercontent.com/47860561/97823527-447ae700-1c87-11eb-8384-1264e1ca2d6b.PNG)
+
+After this done the key needs to be received by entering the following command
+
+ubuntu@ec2-[YOUR IP]:~$ sudo pritunl setup-key
+
 ## Configuring Pritunl
 Now that the server has been installed, it is time to configure it. This is accomplished by navigating to the address of the server in a webrowser to access the web login. The image below shows what that login screen should look like:
 
 ![image](https://user-images.githubusercontent.com/47860561/97822853-27ddaf80-1c85-11eb-9686-5d4885238f5c.png)
 
-ubuntu@ec2-[YOUR IP]:~$
+
 
 
