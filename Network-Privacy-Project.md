@@ -10,9 +10,10 @@ Pritunl is an open source VPN server software that was developed on the OpenVPN 
 For this project Isaac Reeves and I plan to research how to install and configure Pritunl on both the server and client ends. The documentation below will show how to install and configure the Pritunl service. 
 
 # Objectives
-* 
-* 
-* 
+* Create AWS Ubuntu 18.04 Environment
+* Make sure Ubuntu-lan is configured in VM environment
+* Install Pritunal service and configure users and settings
+* Open security port 10965 UDP as ephemeral port for VPN
 
 # Build Procedures
 
