@@ -12,8 +12,27 @@ For this project Isaac Reeves and I plan to research how to install and configur
 # Objectives
 * Create AWS Ubuntu 18.04 Environment
 * Make sure Ubuntu-lan is configured in VM environment
-* Install Pritunal service and configure users and settings
+* Install Pritunl service and configure users and settings
 * Open security port 10965 UDP as ephemeral port for VPN
 
 # Build Procedures
+## Installing Pritunl
+With an Ubuntu 18.04 server setup using AWS use the following commands to install Pritunl on the system:
+
+ubuntu@ec2-[YOUR IP]:~$ sudo systemctl stop apache2
+
+ubuntu@ec2-[YOUR IP]:~$ sudo tee /etc/apt/sources.list.d/pritunl.list << EOF
+deb http://repo.pritunl.com/stable/apt bionic main
+EOF
+
+ubuntu@ec2-[YOUR IP]:~$ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com --recv 7568D9BB55FF9E5287D586017AE645C0CF8E292A
+
+ubuntu@ec2-[YOUR IP]:~$ sudo apt update
+
+ubuntu@ec2-[YOUR IP]:~$ sudo apt-get --assume-yes install pritunl mongodb-server
+
+ubuntu@ec2-[YOUR IP]:~$ sudo systemctl start pritunl mongodb ; sudo systemctl enable pritunl mongodb
+
+ubuntu@ec2-[YOUR IP]:~$
+
 
