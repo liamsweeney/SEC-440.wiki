@@ -46,6 +46,7 @@ Now that the server has been installed, it is time to configure it. This is acco
 
 ![image](https://user-images.githubusercontent.com/47860561/97822853-27ddaf80-1c85-11eb-9686-5d4885238f5c.png)
 
+Once logged on all the configuration should resemble the images below for the users and servers 
 
 
 
