@@ -25,6 +25,8 @@ Once I booted up the system it had a few question that needed to be answered bef
 
 ![](https://user-images.githubusercontent.com/47860561/102277395-3828b180-3ef6-11eb-8c66-c98c160f5ca7.png)
 
+The name assigned by default to the T-Pot honeypot in this instance is friendlypoppy. At this screen the tsec account credentials can be used to log in to the honeypot, though most changes would usually be made via SSH to the system. 
+
 
 
 
