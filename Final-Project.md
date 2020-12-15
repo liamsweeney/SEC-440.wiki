@@ -7,6 +7,8 @@ For my SEC-440 Final project I chose to look into installing T-Pot 20.06 Honeypo
 For both Ubuntu 20 system's I downloaded the latest Ubuntu 20 ISO, and then gave both systems a placement together on their own virtual network where they could communicate with each other. Both VMs I gave 4 gigabits of RAM as well as 50 gigabits of storage. I gave both the T-Pot hosting VM the name of SEC-440 TP and the ELK hosting server the name of SEC-440-ELK T-Pot runs better on more ram, but for the sake of keeping the resource cost lower 4 gigs of RAM was what I originally assigned, as it's the minimum required for creating the ISO image. 
 
 ## Installing T-Pot
+On the SEC440 TP VM:
+
 First before running any other commands, it's important to run the following commands to update the Ubuntu repositories as well as install git to clone the T-Pot repository:
 
 user@ubuntu:~$ sudo apt-get update
@@ -25,9 +27,36 @@ Once I booted up the system it had a few question that needed to be answered bef
 
 ![](https://user-images.githubusercontent.com/47860561/102277395-3828b180-3ef6-11eb-8c66-c98c160f5ca7.png)
 
-The name assigned by default to the T-Pot honeypot in this instance is friendlypoppy. At this screen the tsec account credentials can be used to log in to the honeypot, though most changes would usually be made via SSH to the system. At this stage T-Pot is installed and running and can be accessed by navigating to the IP and port configurations that it lists, and using the created credentials to login. The login screen will lokk like the one below, that shows what a navigation to the ADMIN GUI looks like:
+The name assigned by default to the T-Pot honeypot in this instance is friendlypoppy. At this screen the tsec account credentials can be used to log in to the honeypot, though most changes would usually be made via SSH to the system. At this stage T-Pot is installed and running and can be accessed by navigating to the IP and port configurations that it lists, and using the created credentials to login. The login screen will look like the one below, that shows what a navigation to the ADMIN GUI looks like:
 
 ![](https://user-images.githubusercontent.com/47860561/102278508-eed96180-3ef7-11eb-8fb3-ec7c9f753965.png) 
+
+At this stage T-Pot is ready to be connected to the ELK Stack.
+
+## Installing ELK
+On the SEC-440-ELK VM:
+
+The first thing that needs to be done to install ELK is to make sure that the signing key for elasticsearch is already on the system before the packages are downloaded, this is done with the command below:
+
+user@ubuntu:~$ wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+
+Just like before with the T-Pot server, it's important to start by updating the systems repositories using the same command as previous: 
+
+user@ubuntu:~$ sudo apt-get update
+
+Now that the system updated it's time to install some packages and add the repository definition required for elasticsearch:
+
+user@ubuntu:~$ sudo apt-get install apt-transport-https
+
+user@ubuntu:~$ echo "deb https://artifacts.elastic.co/packages/7.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-7.x.list
+
+With this done it's now time to update yet again and install elasticsearch:
+
+user@ubuntu:~$ sudo apt-get update
+
+user@ubuntu:~$ sudo apt-get install elasticsearch
+
+
 
 
 
