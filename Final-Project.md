@@ -23,8 +23,7 @@ After running this command the tpot.iso and tpot.sha256 files will be generated 
 
 Once I booted up the system it had a few question that needed to be answered before the installation could be completed. This part of the installation was where you set the credentials for the T-Pot users. I left the username as the default tsec, and entered my own unique password. Once I had done this the installation continued for around 20 minutes finally concluding with the T-Pot screen shown below:
 
-![](https://github.com/liamsweeney/SEC-440/issues/1#issuecomment-745592123)
-
+![](https://user-images.githubusercontent.com/47860561/102277395-3828b180-3ef6-11eb-8c66-c98c160f5ca7.png)
 
 
 
