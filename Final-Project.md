@@ -4,9 +4,25 @@
 For my SEC-440 Final project I chose to look into installing T-Pot 20.06 Honeypot on an  Ubuntu 20 VM and ELK Stack on another Ubuntu 20 VM to monitor the honeypot. Both honeypots like T-Pot and monitoring systems like ELK Stack were not as deeply covered in this course, due to this I chose to focus on these two working together. Using these two on my network, I will be able to see where possible threats are coming from, both on the network and geographically.  
 
 ## Project Requirements
-For both Ubuntu 20 system's I will download the latest Ubuntu 20 iso, and then give both systems a placement together on their own virtual network where they can communicate with each other. Both VMs I gave 4 gigabits of RAM as well as 50 gigabits of storage. T-Pot runs better on more ram, but for the sake of keeping the resource cost lower 4 gigs of RAM will have to do.
+For both Ubuntu 20 system's I downloaded the latest Ubuntu 20 ISO, and then gave both systems a placement together on their own virtual network where they could communicate with each other. Both VMs I gave 4 gigabits of RAM as well as 50 gigabits of storage. T-Pot runs better on more ram, but for the sake of keeping the resource cost lower 4 gigs of RAM was what I originally assigned, as it's the minimum required for creating the ISO image. 
 
 ## Installing T-Pot
+First before running any other commands, it's important to run the following commands to update the Ubuntu repositories as well as install git to clone the T-Pot repository:
+
+user@ubuntu:~$ sudo apt-get update
+
+user@ubuntu:~$ git clone https://github.com/dtag-dev-sec/tpotce
+
+user@ubuntu:~$ cd tpotce
+
+Now that the directory exists it's time to run the script that builds the ISO image using this command while in the directory:
+
+user@ubuntu:/tpotce$ sudo ./makeiso.sh
+
+After running this command the tpot.iso and tpot.sha256 files will be generated in the home folder of the T-Pot directory. Now that the ISO file exists it is time to mount it. The way that I mounted the file, I had to restart my system, where it asked what I wanted to boot into, to which I selected T-POT.
+
+
+
 
 
 
