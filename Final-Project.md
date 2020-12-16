@@ -130,7 +130,8 @@ As the last few configuration commands show, I was unable to get my connection b
 
 Another issue that I encountered had to do with T-Pot's built-in WEB event viewer, that would have visualized it's logs much like the Kibana dashboard would have done. While doing the setup, I had setup the credentials for the tsec user, but the WEB user credentials were never prompted. When I attempted to connect to the server through the web browser, I was unable to login, as it didn't take the credentials I had set, and after a few attempts it became inaccessible, and would no longer prompt for login, simply leading to a redirect on the webpage. This means I have no way of easily seeing what is occurring with my honeypot, since I have no way of visualizing and sorting through the data. I was able to setup and configure both servers aside from the very last configuration, which led to the service being all but useless in the end. This taught me to pay the utmost attention to configuration details, as it's possible that during the installation, I did something to either set or skip setting the credrntials needed for the WEB login.      
 
-
+## Completion
+[Final Project Video Demo](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6d3d5c2f-ce02-4ccc-aa9f-ac930027d130)
 
 ## References
 https://towardsdatascience.com/analysing-honeypot-data-using-kibana-and-elasticsearch-5e3d61eb2098
