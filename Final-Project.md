@@ -114,11 +114,12 @@ The Kibana main page is now navigable in the web browser by entering http://192.
 
 ![](https://user-images.githubusercontent.com/47860561/102292986-37067d00-3f14-11eb-938c-fe1725d79ae0.png)
 
- 
+### Installing Beats
+The different beats shippers can be used to move data, metricbeat can be used to create indexes from elastisearch which can be used in Kibana. This is done with the simple commands shown below:
 
+user@ubuntu:~$ sudo apt-get install metricbeat
 
-
-
+user@ubuntu:~$ sudo service metricbeat start
 
 ## References
 https://towardsdatascience.com/analysing-honeypot-data-using-kibana-and-elasticsearch-5e3d61eb2098
@@ -128,4 +129,6 @@ https://stephen-chapendama.medium.com/deploying-monitoring-honeypots-on-gcp-with
 http://github.security.telekom.com/2020/08/honeypot-tpot-20.06-released.html#createiso
 
 https://www.digitalocean.com/community/tutorials/how-to-install-elasticsearch-logstash-and-kibana-elastic-stack-on-ubuntu-20-04
+
+https://github.security.telekom.com/2015/03/honeypot-tpot-concept.html#ssh
 
