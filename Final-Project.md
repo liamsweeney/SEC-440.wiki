@@ -11,15 +11,15 @@ On the SEC440 TP VM:
 
 First before running any other commands, it's important to run the following commands to update the Ubuntu repositories as well as install git to clone the T-Pot repository:
 
-`user@ubuntu:~$ sudo apt-get update`
+> `user@ubuntu:~$ sudo apt-get update`
 
-`user@ubuntu:~$ git clone https://github.com/dtag-dev-sec/tpotce`
+> `user@ubuntu:~$ git clone https://github.com/dtag-dev-sec/tpotce`
 
-`user@ubuntu:~$ cd tpotce`
+> `user@ubuntu:~$ cd tpotce`
 
 Now that the directory exists it's time to run the script that builds the ISO image using this command while in the directory:
 
-`user@ubuntu:/tpotce$ sudo ./makeiso.sh`
+> `user@ubuntu:/tpotce$ sudo ./makeiso.sh`
 
 After running this command the tpot.iso and tpot.sha256 files will be generated in the home folder of the T-Pot directory. Now that the ISO file exists it is time to mount it. The way that I mounted the file, I had to restart my system, where it asked what I wanted to boot into, to which I selected the device labeled with T-Pot.
 
@@ -41,23 +41,23 @@ On the SEC-440-ELK VM:
 ### Installing Elasticsearch
 The first thing that needs to be done to install ELK is to make sure that the signing key for elasticsearch is already on the system before the packages are downloaded, this is done with the command below:
 
-user@ubuntu:~$ wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+> `user@ubuntu:~$ wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -`
 
 Just like before with the T-Pot server, it's important to start by updating the systems repositories using the same command as previous: 
 
-user@ubuntu:~$ sudo apt-get update
+> `user@ubuntu:~$ sudo apt-get update`
 
 Now that the system updated it's time to install some packages and add the repository definition required for elasticsearch:
 
-user@ubuntu:~$ sudo apt-get install apt-transport-https
+> `user@ubuntu:~$ sudo apt-get install apt-transport-https`
 
-user@ubuntu:~$ echo "deb https://artifacts.elastic.co/packages/7.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-7.x.list
+> `user@ubuntu:~$ echo "deb https://artifacts.elastic.co/packages/7.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-7.x.list`
 
 With this done it's now time to update yet again and install elasticsearch:
 
-user@ubuntu:~$ sudo apt-get update
+> `user@ubuntu:~$ sudo apt-get update`
 
-user@ubuntu:~$ sudo apt-get install elasticsearch
+> `user@ubuntu:~$ sudo apt-get install elasticsearch`
 
 With elastisearch installed it's time to edit the elasticsearch .yml file:
 
@@ -65,30 +65,28 @@ user@ubuntu:~$ sudo nano /etc/elasticsearch/elasticsearch.yml
 
 Edit the network section to resemble below:
 
-network.host "192.168.241.140"
-
-http.port:9200
-
-cluster.initial_master_nodes: ["192.168.241.140"]
+> `network.host "192.168.241.140"`
+> `http.port:9200`
+> `cluster.initial_master_nodes: ["192.168.241.140"]`
 
 With the file configured the service can now be started:
 
-user@ubuntu:~$ sudo service elasticsearch start
+> `user@ubuntu:~$ sudo service elasticsearch start`
 
-After doing this service should now be started and it should have some data visible by navigating to the host address with the correct port, 192.168.241.140:9200.That page is show in the image below:
+After doing this service should now be started and it should have some data visible by navigating to the host address with the correct port, 192.168.241.140:9200. That page is show in the image below:
 
 ![](https://user-images.githubusercontent.com/47860561/102287211-f6086b80-3f07-11eb-9f18-ea7eb0935ae2.png)
 
 ### Installing Logstash
 Logstash depends on java, so it is necessary to install this dependency before beginning with the Logstash installation, the following commands enusre java is installed:
 
-user@ubuntu:~$ sudo apt-get install default-jre
+> `user@ubuntu:~$ sudo apt-get install default-jre`
 
-user@ubuntu:~$ java -version 
+> `user@ubuntu:~$ java -version `
 
 The second command should return what version of java is installed if it installed correctly. Now Logstash can be installed:
 
-user@ubuntu:~$ sudo apt-get install logstash
+> `user@ubuntu:~$ sudo apt-get install logstash`
 
 Logstash is installed, but it currently doesn't have a data pipeline configured yet, before this is done the rest of the ELK elements will need to be installed.
 
@@ -96,19 +94,18 @@ Logstash is installed, but it currently doesn't have a data pipeline configured 
 
 Kibana shouldn't require any dependencies being setup beforehand, and can be installed with: 
 
-user@ubuntu:~$ sudo apt-get install kibana
+> `user@ubuntu:~$ sudo apt-get install kibana`
 
 Now it's time to configure Kibana by opening the kibana.yml file with the command below, and then changing the files lines to include the lines below:
 
-user@ubuntu:~$ sudo nano /etc/kibana/kibana.yml
+> `user@ubuntu:~$ sudo nano /etc/kibana/kibana.yml`
 
- server.port: 5601
-
- elasticsearch.hosts: ["http://192.168.241.140:9200"]
+>  `server.port: 5601`
+>  `elasticsearch.hosts: ["http://192.168.241.140:9200"]`
 
 After the service has been configured run it using the command below:
 
-user@ubuntu:~$ sudo service kibana start
+> `user@ubuntu:~$ sudo service kibana start`
 
 The Kibana main page is now navigable in the web browser by entering http://192.168.241.140:9200 like shown below:
 
@@ -117,14 +114,14 @@ The Kibana main page is now navigable in the web browser by entering http://192.
 ### Installing Beats
 The different beats shippers can be used to move data, metricbeat can be used to create indexes from elastisearch which can be used in Kibana. This is done with the simple commands shown below:
 
-user@ubuntu:~$ sudo apt-get install metricbeat
+> `user@ubuntu:~$ sudo apt-get install metricbeat`
 
-user@ubuntu:~$ sudo service metricbeat start
+> `user@ubuntu:~$ sudo service metricbeat start`
 
 ## Sending Logs to ELK
 To send the logs gathered from T-Pot to ELK so that they can be displayed in Kibana, it requires the ssh daemon on the T-Pot server to be enabled, this is so that there can be an exchange of keeps between the system. The only documentation that guided this process was out of date and did not work. If it were to have worked, the command that would have been used after enabling SSH would have been:
 
-user@ubuntu:~$ ssh -p 64295 -l tsec -N -L8080:127.0.0.1:64296 192.168.241.139
+> `user@ubuntu:~$ ssh -p 64295 -l tsec -N -L8080:127.0.0.1:64296 192.168.241.139`
 
 I would have then been able to access my T-Pots logs through the Kibana dashboard by navigating to http://127.0.0.1:8080, where it was set to forward to.
 
