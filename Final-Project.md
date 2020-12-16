@@ -121,6 +121,18 @@ user@ubuntu:~$ sudo apt-get install metricbeat
 
 user@ubuntu:~$ sudo service metricbeat start
 
+## Sending Logs to ELK
+To send the logs gathered from T-Pot to ELK so that they can be displayed in Kibana, it requires the ssh daemon on the T-Pot server to be enabled, this is so that there can be an exchange of keeps between the system. The only documentation that guided this process was out of date and did not work. If it were to have worked, the command that would have been used after enabling SSH would have been:
+
+user@ubuntu:~$ ssh -p 64295 -l tsec -N -L8080:127.0.0.1:64296 192.168.241.139
+
+I would have then been able to access my T-Pots logs through the Kibana dashboard by navigating to http://127.0.0.1:8080, where it was set to forward to.
+
+## Lessons Learned/Issues Encountered
+As the last few configuration commands show, I was unable to get my connection between ELK Stack and T-Pot to work, despite setting up and installing the ISO 
+
+
+
 ## References
 https://towardsdatascience.com/analysing-honeypot-data-using-kibana-and-elasticsearch-5e3d61eb2098
 
