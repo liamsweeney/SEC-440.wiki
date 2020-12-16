@@ -27,7 +27,9 @@ Once I booted up the system it had a few question that needed to be answered bef
 
 ![](https://user-images.githubusercontent.com/47860561/102277395-3828b180-3ef6-11eb-8c66-c98c160f5ca7.png)
 
-The name assigned by default to the T-Pot honeypot in this instance is friendlypoppy. At this screen the tsec account credentials can be used to log in to the honeypot, though most changes would usually be made via SSH to the system. At this stage T-Pot is installed and running and can be accessed by navigating to the IP and port configurations that it lists, and using the created credentials to login. The login screen will look like the one below, that shows what a navigation to the ADMIN GUI looks like:
+The name assigned by default to the T-Pot honeypot in this instance is friendlypoppy. At this screen the tsec account credentials can be used to log in to the honeypot, though most changes would usually be made via SSH to the system. 
+
+At this stage T-Pot is installed and running and can be accessed by navigating to the IP and port configurations that it lists from the SEC-440-ELK server, using the created credentials to login. The login screen will look like the one below, that shows what a navigation to the ADMIN GUI looks like:
 
 ![](https://user-images.githubusercontent.com/47860561/102278508-eed96180-3ef7-11eb-8fb3-ec7c9f753965.png) 
 
@@ -56,8 +58,25 @@ user@ubuntu:~$ sudo apt-get update
 
 user@ubuntu:~$ sudo apt-get install elasticsearch
 
+With elastisearch installed it's time to edit the elasticsearch .yml file:
 
+user@ubuntu:~$ sudo nano /etc/elasticsearch/elasticsearch.yml
 
+Edit the network section to resemble below:
+
+network.host "192.168.241.140"
+
+http.port:9200
+
+cluster.initial_master_nodes: ["192.168.241.140"]
+
+With the file configured the service can now be started:
+
+user@ubuntu:~$ sudo service elasticsearch start
+
+After doing this service should now be started and it should have some data visible by navigating to the host address with the correct port, 192.168.241.140:9200.That page is show in the image below:
+
+![](https://user-images.githubusercontent.com/47860561/102287211-f6086b80-3f07-11eb-9f18-ea7eb0935ae2.png)
 
 
 
