@@ -11,15 +11,15 @@ On the SEC440 TP VM:
 
 First before running any other commands, it's important to run the following commands to update the Ubuntu repositories as well as install git to clone the T-Pot repository:
 
-user@ubuntu:~$ sudo apt-get update
+`user@ubuntu:~$ sudo apt-get update`
 
-user@ubuntu:~$ git clone https://github.com/dtag-dev-sec/tpotce
+`user@ubuntu:~$ git clone https://github.com/dtag-dev-sec/tpotce`
 
-user@ubuntu:~$ cd tpotce
+`user@ubuntu:~$ cd tpotce`
 
 Now that the directory exists it's time to run the script that builds the ISO image using this command while in the directory:
 
-user@ubuntu:/tpotce$ sudo ./makeiso.sh
+`user@ubuntu:/tpotce$ sudo ./makeiso.sh`
 
 After running this command the tpot.iso and tpot.sha256 files will be generated in the home folder of the T-Pot directory. Now that the ISO file exists it is time to mount it. The way that I mounted the file, I had to restart my system, where it asked what I wanted to boot into, to which I selected the device labeled with T-Pot.
 
