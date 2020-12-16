@@ -38,6 +38,7 @@ At this stage T-Pot is ready to be connected to the ELK Stack.
 ## Installing ELK
 On the SEC-440-ELK VM:
 
+### Installing Elasticsearch
 The first thing that needs to be done to install ELK is to make sure that the signing key for elasticsearch is already on the system before the packages are downloaded, this is done with the command below:
 
 user@ubuntu:~$ wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
@@ -78,6 +79,45 @@ After doing this service should now be started and it should have some data visi
 
 ![](https://user-images.githubusercontent.com/47860561/102287211-f6086b80-3f07-11eb-9f18-ea7eb0935ae2.png)
 
+### Installing Logstash
+Logstash depends on java, so it is necessary to install this dependency before beginning with the Logstash installation, the following commands enusre java is installed:
+
+user@ubuntu:~$ sudo apt-get install default-jre
+
+user@ubuntu:~$ java -version 
+
+The second command should return what version of java is installed if it installed correctly. Now Logstash can be installed:
+
+user@ubuntu:~$ sudo apt-get install logstash
+
+Logstash is installed, but it currently doesn't have a data pipeline configured yet, before this is done the rest of the ELK elements will need to be installed.
+
+### Installing Kibana
+
+Kibana shouldn't require any dependencies being setup beforehand, and can be installed with: 
+
+user@ubuntu:~$ sudo apt-get install kibana
+
+Now it's time to configure Kibana by opening the kibana.yml file with the command below, and then changing the files lines to include the lines below:
+
+user@ubuntu:~$ sudo nano /etc/kibana/kibana.yml
+
+ server.port: 5601
+
+ elasticsearch.hosts: ["http://192.168.241.140:9200"]
+
+After the service has been configured run it using the command below:
+
+user@ubuntu:~$ sudo service kibana start
+
+The Kibana main page is now navigable in the web browser by entering http://192.168.241.140:9200 like shown below:
+
+![](https://user-images.githubusercontent.com/47860561/102292986-37067d00-3f14-11eb-938c-fe1725d79ae0.png)
+
+ 
+
+
+
 
 
 ## References
@@ -86,3 +126,6 @@ https://towardsdatascience.com/analysing-honeypot-data-using-kibana-and-elastics
 https://stephen-chapendama.medium.com/deploying-monitoring-honeypots-on-gcp-with-kibana-899fef6fdf76
 
 http://github.security.telekom.com/2020/08/honeypot-tpot-20.06-released.html#createiso
+
+https://www.digitalocean.com/community/tutorials/how-to-install-elasticsearch-logstash-and-kibana-elastic-stack-on-ubuntu-20-04
+
