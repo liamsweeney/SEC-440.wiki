@@ -83,6 +83,65 @@ vyos@vyos01/02-yourname:~# commit
 
 vyos@vyos01/02-yourname:~# save
 
+**The next set of commands creates the vrrp groups for redundancy on the system with priority 200 assigned to vyos1 and priority 1 assigned to vyos 2**
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group LAN interface eth1
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group LAN priority 200
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group LAN virtual-address 10.0.5.1/24
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group LAN vrid 167
+
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group OPT interface eth2
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group OPT priority 200
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group OPT virtual-address 10.0.6.1/24
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group OPT vrid 168
+
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group wangroup16 interface eth0
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group wangroup16 priority 200
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group wangroup16 virtual-address 10.0.17.86/24
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group wangroup16 vrid 166
+
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group LAN interface eth1
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group LAN priority 1
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group LAN virtual-address 10.0.5.1/24
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group LAN vrid 167
+
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group OPT interface eth2
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group OPT priority 1
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group OPT virtual-address 10.0.6.1/24
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group OPT vrid 168
+
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group wangroup16 interface eth0
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group wangroup16 priority 1
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group wangroup16 virtual-address 10.0.17.86/24
+
+vyos@vyos01/02-yourname:~#set high-availability vrrp group wangroup16 vrid 166  
+
+vyos@vyos01/02-yourname:~# commit
+
+vyos@vyos01/02-yourname:~# save
+
 ## ****ON WEB-01****
 
 After configuring the network settings for Web01:
