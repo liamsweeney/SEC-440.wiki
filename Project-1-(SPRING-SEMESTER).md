@@ -172,7 +172,7 @@ The below image shows the correct network configuration for xubuntu-lan
 
 ## PROJECT 1 REFLECTIONS
 
-Despite having tackled this project once before I still ran into issues with getting DNS to function correctly across all of the systems. I struggled when it came to getting the vyos systems to be synced up with all the correct rules as well to allow for connectivity. Many of my issues stemmed from not restarting or missing/swapping rules within vyos.   
+Despite having tackled this project once before I still ran into issues with getting DNS to function correctly across all of the systems. I struggled when it came to getting the vyos systems to be synced up with all the correct rules as well to allow for connectivity. Many of my issues stemmed from not restarting the target systems after network configuration changes or missing/swapping rules within vyos.   
 
  
 
