@@ -109,7 +109,7 @@ The below image shows the correct network configurations for xubuntu-wan
 
 The below image shows the correct network configuration for xubuntu-lan
 
-![](https://user-images.githubusercontent.com/47860561/107180175-30413700-69a6-11eb-8376-f39426cfa4a6.png)
+![](https://user-images.githubusercontent.com/47860561/107180082-f8d28a80-69a5-11eb-984e-f0f5c59312c5.png)
 
 ## PROJECT 1 REFLECTIONS
 
