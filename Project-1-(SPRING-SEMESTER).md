@@ -17,7 +17,7 @@ vyos@vyos01/02-yourname:~$ reboot
 
 **The next commands will set the network interfaces.**
 
-vyos@vyos01/02-yourname:~# set interfaces ethernet eth0 address 10.0.17.20/24
+vyos@vyos01/02-yourname:~# set interfaces ethernet eth0 address 10.0.17.26/24
 
 vyos@vyos01/02-yourname:~# set interfaces ethernet eth0 description SEC440-WAN
 
@@ -85,11 +85,7 @@ vyos@vyos01/02-yourname:~# save
 
 ## ****ON WEB-01****
 
-[root@web01-yourname ~]# nmtui
-
-![](https://user-images.githubusercontent.com/47860561/93721306-1ae58080-fb5d-11ea-8a68-f87b80409a3a.png)
-
-The above image shows the configuration changes necessary for it to be networked correctly. The commands below allow for http and ssh to come through WEB-01's firewall permanently. 
+After configuring the network settings for Web01:
 
 [root@web01-yourname ~]#sudo firewall-cmd --zone=public --permanent --add-port=80/tcp
 
@@ -105,15 +101,15 @@ The above image shows the configuration changes necessary for it to be networked
 
 ## **ON XBUNTU-WAN**
 
-The below image shows how to reach the network settings using the highlighted file paths.
+The below image shows the correct network configurations for xubuntu-wan
 
- ![](https://user-images.githubusercontent.com/47860561/93721541-01453880-fb5f-11ea-997c-5ce1450e999d.JPG)
+ ![](https://github.com/liamsweeney/SEC-440/issues/1#issuecomment-774881825)
 
 ## **ON XBUNTU-LAN**
 
-The below image shows how to reach the network settings using the highlighted file paths.
+The below image shows the correct network configuration for xubuntu-lan
 
-![](https://user-images.githubusercontent.com/47860561/93721744-fc34b900-fb5f-11ea-8a92-31c663242d14.JPG)
+![](https://github.com/liamsweeney/SEC-440/issues/1#issuecomment-774882441)
 
 ## PROJECT 1 REFLECTIONS
 
