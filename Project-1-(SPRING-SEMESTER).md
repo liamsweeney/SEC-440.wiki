@@ -103,7 +103,7 @@ After configuring the network settings for Web01:
 
 The below image shows the correct network configurations for xubuntu-wan
 
- ![](https://github.com/liamsweeney/SEC-440/issues/1#issuecomment-774881825)
+![](https://user-images.githubusercontent.com/47860561/107180082-f8d28a80-69a5-11eb-984e-f0f5c59312c5.png)
 
 ## **ON XBUNTU-LAN**
 
