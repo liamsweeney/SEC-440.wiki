@@ -38,7 +38,11 @@ vyos@vyos01/02-yourname:~# commit
 vyos@vyos01/02-yourname:~# save
 
 ### Now that the rules are set, both VyOS boxes should look something like this:
-![](https://user-images.githubusercontent.com/47860561/96905176-1c5cde00-1466-11eb-89c5-6e90c7a69a5a.PNG)
+![](https://user-images.githubusercontent.com/47860561/107993455-76028e80-6fa8-11eb-9e41-2e58c1aa6033.png)
+
+![](https://user-images.githubusercontent.com/47860561/107993536-a6e2c380-6fa8-11eb-8de9-3c8dc08587cc.png)
+
+![](https://user-images.githubusercontent.com/47860561/107993667-fa551180-6fa8-11eb-8275-fa544a072c80.png)
  
 ## On Web01 and Web02:
 Using nmuti make sure that both systems are networked correctly with the gateway and DNS servers set to the same '10.0.5.1' address. On the command line for both systems you'll want to enter the below command:
