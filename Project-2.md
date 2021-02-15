@@ -11,11 +11,11 @@ vyos@vyos01/02-yourname:~#  set nat source rule 15 source address 10.0.5.0/24
 
 vyos@vyos01/02-yourname:~#  set nat source rule 15 translation address 'masquerade'
 
-vyos@vyos01/02-yourname:~#  set nat source rule 11 outbound-interface 'eth2'
+vyos@vyos01/02-yourname:~#  set nat source rule 20 outbound-interface 'eth2'
 
-vyos@vyos01/02-yourname:~#  set nat source rule 11 source address '10.0.5.0/24'
+vyos@vyos01/02-yourname:~#  set nat source rule 20 source address '10.0.5.0/24'
 
-vyos@vyos01/02-yourname:~#  set nat source rule 11 translation address 'masquerade' 
+vyos@vyos01/02-yourname:~#  set nat source rule 20 translation address 'masquerade' 
 
 vyos@vyos01/02-yourname:~# set nat source rule 10 outbound-interface 'eth0'
 
@@ -23,15 +23,15 @@ vyos@vyos01/02-yourname:~# set nat source rule 10 source address '10.0.6.0/24'
 
 vyos@vyos01/02-yourname:~#  set nat source rule 10 translation address 'masquerade'
 
-vyos@vyos01/02-yourname:~# set nat destination rule 10 description 'HTTP'
+vyos@vyos01/02-yourname:~# set nat destination rule 20 description 'OPT-HTTP'
 
-vyos@vyos01/02-yourname:~# set nat destination rule 10 destination port 80
+vyos@vyos01/02-yourname:~# set nat destination rule 20 destination port 80
 
-vyos@vyos01/02-yourname:~# set nat destination rule 10 inbound-interface 'eth0'
+vyos@vyos01/02-yourname:~# set nat destination rule 20 inbound-interface 'eth0'
 
-vyos@vyos01/02-yourname:~# set nat destination rule 10 protocol 'tcp'
+vyos@vyos01/02-yourname:~# set nat destination rule 20 protocol 'tcp'
 
-vyos@vyos01/02-yourname:~# set nat destination rule 10 translation address '10.0.6.10'
+vyos@vyos01/02-yourname:~# set nat destination rule 20 translation address '10.0.6.10'
 
 vyos@vyos01/02-yourname:~# commit
 
