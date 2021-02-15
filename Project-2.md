@@ -3,13 +3,13 @@ This project was aimed at making the network redundant, it was accomplished thro
 ## On the VyOS Systems
 vyos@vyos01/02-yourname:~$  configure
 
-vyos@vyos01/02-yourname:~#  set nat source rule 10 description 'NAT FROM LAN to WAN'
+vyos@vyos01/02-yourname:~#  set nat source rule 15 description 'NAT FROM LAN to WAN'
 
-vyos@vyos01/02-yourname:~#  set nat source rule 10 outbound-interface 'eth0'
+vyos@vyos01/02-yourname:~#  set nat source rule 15 outbound-interface 'eth0'
 
-vyos@vyos01/02-yourname:~#  set nat source rule 10 source address 10.0.5.0/24
+vyos@vyos01/02-yourname:~#  set nat source rule 15 source address 10.0.5.0/24
 
-vyos@vyos01/02-yourname:~#  set nat source rule 10 translation address 'masquerade'
+vyos@vyos01/02-yourname:~#  set nat source rule 15 translation address 'masquerade'
 
 vyos@vyos01/02-yourname:~#  set nat source rule 11 outbound-interface 'eth2'
 
@@ -17,11 +17,11 @@ vyos@vyos01/02-yourname:~#  set nat source rule 11 source address '10.0.5.0/24'
 
 vyos@vyos01/02-yourname:~#  set nat source rule 11 translation address 'masquerade' 
 
-vyos@vyos01/02-yourname:~# set nat source rule 12 outbound-interface 'eth0'
+vyos@vyos01/02-yourname:~# set nat source rule 10 outbound-interface 'eth0'
 
-vyos@vyos01/02-yourname:~# set nat source rule 12 source address '10.0.6.0/24'
+vyos@vyos01/02-yourname:~# set nat source rule 10 source address '10.0.6.0/24'
 
-vyos@vyos01/02-yourname:~#  set nat source rule 12 translation address 'masquerade'
+vyos@vyos01/02-yourname:~#  set nat source rule 10 translation address 'masquerade'
 
 vyos@vyos01/02-yourname:~# set nat destination rule 10 description 'HTTP'
 
