@@ -44,15 +44,15 @@ vyos@vyos01/02-yourname:~# save
 
 ![](https://user-images.githubusercontent.com/47860561/107993667-fa551180-6fa8-11eb-8275-fa544a072c80.png)
  
-## On Web01 and Web02:
+## On WEB-01 and WEB-02:
 Using nmuti make sure that both systems are networked correctly with the gateway and DNS servers set to the same '10.0.5.1' address. On the command line for both systems you'll want to enter the below command:
 
-[root@web01/2-yourname ~]# sudo firewall-cmd --permanent --add-port=80/tcp
+[root@WEB-01/2-yourname ~]# sudo firewall-cmd --permanent --add-port=80/tcp
 
-[root@web01/2-yourname ~]#firewall-cmd --reload 
+[root@WEB01/2-yourname ~]#firewall-cmd --reload 
 
 The below image shows what the firewall on both devices should look like after the port is added:
-![](https://user-images.githubusercontent.com/47860561/96909276-d3a82380-146b-11eb-9ede-db7a025ece37.PNG)
+![](https://user-images.githubusercontent.com/47860561/107994752-39846200-6fab-11eb-9371-0aa9e205824b.png)
 
 ## On the HA1 and HA2 Systems
 Configure the IP addresses by editing the file as shown below:
