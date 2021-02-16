@@ -79,3 +79,7 @@ Now that both systems have been configured its time to restart both service to c
 champuser@ubuntu:~$ systemctl restart haproxy
 
 champuser@ubuntu:~$ systemctl restart keepalived 
+
+## Reflection
+
+Despite having done this project once before, I still experienced issues with the Ubuntu servers and getting them set up using netplan, as well as making it so haproxy and keeplaived work properly. What I was able to do and make work correctly on one proxy system failed on another without giving me a chance to make it work. I was unable to complete the project fully at the moment due to the failure of the second proxy server for which I couldn't find a solution. 
