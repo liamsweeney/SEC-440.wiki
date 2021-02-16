@@ -56,7 +56,7 @@ The below image shows what the firewall on both devices should look like after t
 
 ## On the HA1 and HA2 Systems
 Configure the IP addresses by editing the file as shown below:
-![](https://user-images.githubusercontent.com/47860561/96928891-3bb83300-1487-11eb-9393-a5a62e2e2cb0.PNG)
+![](https://user-images.githubusercontent.com/47860561/108011638-7f562000-6fd5-11eb-9d07-29b1ad028a69.png)
 
 After a quick restart you should now update the systems and download the proxy applications using the below commands:
 
