@@ -72,7 +72,7 @@ Then using your editing tool of choice go into the /etc/haproxy/haproxy.cfg file
 ![](https://user-images.githubusercontent.com/47860561/96931311-16c5bf00-148b-11eb-9550-a89d2094709f.PNG)
 
 After this has been done go into the /etc/keepalived/keepalived.conf file and add the following using your text editor of choice:
-![](https://user-images.githubusercontent.com/47860561/96931708-b6834d00-148b-11eb-945e-3fc8899db511.PNG)
+![](https://user-images.githubusercontent.com/47860561/108015854-2a1f0c00-6fdf-11eb-916a-4d00929fa622.png)
 
 Now that both systems have been configured its time to restart both service to complete the project. This is done using the following commands:
 
