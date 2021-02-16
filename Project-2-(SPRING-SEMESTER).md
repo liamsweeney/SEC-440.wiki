@@ -60,11 +60,13 @@ Configure the IP addresses by editing the file as shown below:
 
 After a quick restart you should now update the systems and download the proxy applications using the below commands:
 
-champuser@ubuntu:~$ apt-get update
+champuser@ubuntu:~$ sudo -i
 
-champuser@ubuntu:~$ apt-get haproxy
+root@ubuntu:~$ apt-get update
 
-champuser@ubuntu:~$ apt-get keepalived
+root@ubuntu:~$ apt-get install haproxy
+
+root@ubuntu:~$ apt-get install keepalived
 
 Then using your editing tool of choice go into the /etc/haproxy/haproxy.cfg file and add the following lines to the bottom of the file:
 ![](https://user-images.githubusercontent.com/47860561/96931311-16c5bf00-148b-11eb-9550-a89d2094709f.PNG)
