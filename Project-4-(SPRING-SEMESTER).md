@@ -108,5 +108,5 @@ With this done all the configurations should be complete.
 
 ## Reflection
 
-I had a lot of trouble with syntax and changing documentation around some of the elements of mysql making it much harder to setup than it should have been. Since my previous configurations from the last lab were only in semi working order it also made it harder for me to test my configurations, and in the end exit
+I had a lot of trouble with syntax and changing documentation around some of the elements of mysql making it much harder to setup than it should have been. Since my previous configurations from the last lab were only in semi working order it also made it harder for me to test my configurations. I also ran into issues with mediawiki permissions for connecting to my database which I was unable to solve in the end. 
  
