@@ -76,5 +76,34 @@ The last command should show an output similar to the image below:
 
 Take note of the File name and the position number, as these are necessary for setting up the slave server.
 
+## Configuring the Slave Server
+
+Very much like setting up the master server, once again the mysqld.cnf needs to be edited, this time with the server-id set to = 2
+
+Once the file is edited and saved, it's time to restart mysql and configure the slave servers parameters using the information we recieved from our master server before: 
+
+root@ubuntu:~# systemctl restart mysql
+
+root@ubuntu:~# mysql
+
+mysql> STOP SLAVE;
+
+mysql> CHANGE MASTER TO
+
+mysql> MASTER_HOST='10.0.5.20',
+
+mysql> MASTER_USER='slave_user',
+
+mysql> MASTER_PASSWORD='password',
+
+mysql> MASTER_LOG_FILE='mysql-bin.000001',
+
+mysql> MASTER_LOG_POS=629;
+
+Now that the configurations are complete the slave server can be started with the following command
+
+mysql> START SLAVE;
+
+With this done all the configurations should be complete.
 
  
