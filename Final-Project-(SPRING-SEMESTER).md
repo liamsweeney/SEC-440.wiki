@@ -13,7 +13,7 @@ Now that the service has been downloaded it's time to install it. Since I had pr
 
 ![](https://user-images.githubusercontent.com/47860561/116915385-f0db5d00-ac19-11eb-94f0-2c2882762461.png)  
 
-
+I had to stop a few times during the installation process to install dependencies that had not been previously installed for the "./configure" command to function properly.  
 
 
 ## Vulnerability Research Links
