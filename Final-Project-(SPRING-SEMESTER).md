@@ -4,6 +4,8 @@ For my final project, I chose to look at a vulnerability that is inherent in all
 
 ## Vulnerability Research Links
 
+https://www.exploit-db.com/exploits/45001
+
 https://labs.secforce.com/2018/03/openssh_exploit_32_and_64_bit/
 
 https://seclists.org/fulldisclosure/2014/Oct/35
