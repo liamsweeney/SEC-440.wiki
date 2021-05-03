@@ -9,6 +9,13 @@ I decided to use the old web01 server from previous labs as the target for this 
 ![](https://user-images.githubusercontent.com/47860561/116911323-b58a5f80-ac14-11eb-96c4-a798af2557a9.png)
 
 
+Now that the service has been downloaded it's time to install it. Since I had previously disabled and removed the service, it was necessary to recreate the previous /var/lib/sshd directory to host my OpenSSH service. Due to this specific vulnerability relating to Chroot, I did not specify any ownership of the directory, instead just creating a user for the directory, to simulate the environment in which this vulnerability can take place. Using a quick move command, I moved the unencrypted "openssh-6.6p1" directory to it's new home. While inside the directory the command "./configure" is used to compile the program and finalize the installation. If the installation works without any errors the output should look something like the image below:
+
+![](https://user-images.githubusercontent.com/47860561/116915385-f0db5d00-ac19-11eb-94f0-2c2882762461.png)  
+
+
+
+
 ## Vulnerability Research Links
 
 https://www.exploit-db.com/exploits/45001
