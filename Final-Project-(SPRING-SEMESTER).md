@@ -4,8 +4,7 @@ For my final project, I chose to look at a vulnerability that is inherent in all
 
 ## Setting up the Target
 
-I decided to use the old web01 server from previous labs as the target for this project. Since Centos 7 comes with the latest version of OpenSSH, it was necessary to first disable and remove the service from the system before the older more vulnerable version can be installed. Once the service was removed successfully I had to use a curl request as show below, to download the vulnerable version of OpenSSH. 
-
+I decided to use the old web01 server from previous labs as the target for this project. Since Centos 7 comes with the latest version of OpenSSH, it was necessary to first disable and remove the service from the system before the older more vulnerable version can be installed. Unfortunately there isn't an option to directly download an older version of OpenSSH via the yum repo, but thankfully each iteration of the program is archived and availbe to be installed from a separate website. Using a curl request as show below, the vulnerable version of OpenSSH 6.6p1 can be downloaded:
 ![](https://user-images.githubusercontent.com/47860561/116911323-b58a5f80-ac14-11eb-96c4-a798af2557a9.png)
 
 
